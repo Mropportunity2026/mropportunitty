@@ -4,5 +4,5 @@ POWERonSIno ANI-01
 
 POWERonSIno TPV
 
-POWERonSI usuario
+POWERonSIno usuario
       
